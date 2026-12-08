@@ -111,7 +111,7 @@ function Login() {
                             className="arimo-regular-bold">
                             ¿No tienes una cuenta? 
                             <a href="#" 
-                        // style={{color:  "#007BFF", textDecoration: "none"}} className="arimo-regular-bold"
+                        // style={{color: "#007BFF", textDecoration: "none"}} className="arimo-regular-bold"
                             >
                                 Regístrate aquí
                             </a>
