@@ -1,0 +1,25 @@
+.wd-button{
+    width: 100%;
+    padding: 14px 20px;
+
+    background-color: #309986;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.wd-button:hover{
+    background-color: #267D70;
+}
+
+.wd-button:disabled {
+    background-color: #E2ECE9;
+    cursor: not-allowed;
+}
