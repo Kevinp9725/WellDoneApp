@@ -1,0 +1,288 @@
+:root {
+    --wd-primary: #309986;
+    --wd-primary-hover: #267D70;
+    --wd-background: #FFFFFF;
+    --wd-text: #333333;
+    --wd-border: #c0bcbc;
+    --wd-input-bg-color:#EFEFEF;
+}
+
+/* Custom Button */
+
+.wd-btn-primary {
+    background-color: var(--wd-primary);
+    border-color: var(--wd-primary);
+    color: white;
+    border-radius: 30px;
+    padding: 12px 20px;
+    width: 80%;
+    
+}
+
+.wd-btn-primary:hover {
+    background-color: var(--wd-primary-hover);
+    border-color: var(--wd-primary-hover);
+}
+
+/* Custom Input */
+
+.wd-input {
+    border-radius: 25px;
+    padding: 12px 16px;
+    border: 2px solid var(--wd-border);
+    width: 80%;
+    background-color: var(--wd-input-bg-color);
+    margin-bottom: 30px;
+    border-color: var(--wd-border);
+}
+
+.wd-input:focus {
+    border-color: var(--wd-primary);
+    box-shadow: 0 0 0 0.2rem rgba(48, 153, 134, 0.15);
+}
+
+.wd-login-background {
+    background-color: var(--wd-background);
+    background-image: url('https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"');
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    align-items: center;
+    animation: slide-background 30s infinite linear;
+}
+
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.arimo-regular-bold {
+  font-family: "Arimo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;   
+}
+
+@keyframes slide-background {
+    0%, 15% {
+        background-image: url('https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');
+    }
+
+    25%, 40% {
+        background-image: url('https://images.unsplash.com/photo-1624595111085-79ec6cce2154?q=80&w=2075&auto=format&fit=crop&ixlib=rb-4.1.0');
+    }
+
+    50%, 60% {
+        background-image: url('https://images.unsplash.com/photo-1721637713270-5470ea1d6389?q=80&w=2075&auto=format&fit=crop&ixlib=rb-4.1.0');
+    }
+
+    70%, 80% {
+        background-image: url('https://images.unsplash.com/photo-1630939516379-8ee02b0ba6fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');
+    }
+
+    90%, 100% {
+        background-image: url('https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0');
+    }
+}
+
+
+/* =====================================
+   LOGIN RESPONSIVE DESIGN
+===================================== */
+
+/* Main background */
+.wd-login-background {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Login panel */
+.wd-login-panel {
+    width: 35%;
+    height: 100vh;
+    background-color: #EFEFEF;
+    text-align: center;
+    box-shadow: 0 0 300px rgba(0, 0, 0, 1);
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 3rem;
+}
+
+/* Logo */
+.wd-logo-container {
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wd-logo {
+    width: 80%;
+    max-width: 300px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Welcome message */
+.wd-welcome-container {
+    min-height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wd-welcome-container h1 {
+    color: var(--wd-text);
+    font-size: clamp(1.7rem, 2.5vw, 2.5rem);
+}
+
+/* Login form */
+.wd-login-form {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    /* flex: 1; */
+    padding-top: 2rem;
+    text-align: left;
+}
+
+.wd-login-form h4 {
+    color: var(--wd-text);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.wd-input {
+    width: 100%;
+}
+
+/* Remember me */
+.wd-remember-me {    
+    align-items: center;
+    gap: 10px;
+}
+
+.wd-forgot-password {
+    text-align: right;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* Login actions */
+.wd-login-actions {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 1rem 0 2rem;
+}
+
+.login-button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.wd-signup-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Image panel */
+.wd-login-image {
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 768px) {
+
+    .wd-login-panel {
+        padding: 0 2rem;
+        box-shadow: 0 0 100px rgba(0, 0, 0, 1);
+        width: 60%;
+        height: 80vh;
+        margin: auto auto;
+        border-radius: 20px;
+    }
+
+    .wd-logo-container {
+        height: 18vh;
+    }
+
+    .wd-logo {
+        width: 65%;
+        max-width: 250px;
+    }
+
+    .wd-login-image {
+        display: none;
+    }
+
+    .wd-login-form {
+        padding-top: 1rem;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 575.98px) {
+
+    .wd-login-panel {
+        padding: 0 1.25rem;
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .login-button {
+        width: 100%;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    .wd-logo-container {
+        height: 16vh;
+    }
+
+    .wd-logo {
+        width: 60%;
+        max-width: 200px;
+    }
+
+    .wd-welcome-container h1 {
+        font-size: 1.7rem;
+    }
+
+    .wd-login-form h4 {
+        font-size: 1rem;
+    }
+
+    .wd-login-form{
+        max-height: 60vh;
+    }
+
+    .wd-input {
+        padding: 10px 14px;
+        font-size: 0.9rem;
+    }
+
+    .wd-btn-primary {
+        width: 100%;
+    }
+}
